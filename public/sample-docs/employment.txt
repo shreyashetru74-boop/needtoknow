@@ -1,0 +1,3 @@
+Employment Contract. Employee: Priya Raman. Employer: Northwind Analytics Ltd. Employee ID: NW-0098213. Location: Toronto, Ontario, Canada.
+Base salary: CAD 96,000 per year. Probation: 6 months. Notice period: 2 weeks during probation, 8 weeks after. Non-compete: 12 months within Canada.
+Vacation: 15 days per year. Bonus: up to 10 percent at employer discretion. Contact: priya.raman@example.com.

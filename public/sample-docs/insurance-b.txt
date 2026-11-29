@@ -1,0 +1,3 @@
+Health Insurance Policy. Insured: Lena Fischer. Policy Number: PX-7783301. Address: 902 Cedar Avenue, Denver, Colorado, United States.
+Annual family deductible: $5,200. Out-of-pocket maximum: $9,400. Primary care visit copay: $20. Emergency room visit: $500 after deductible.
+Out-of-network care is covered at 40 percent after the deductible. Contact: lena.fischer@example.com.

@@ -1,0 +1,3 @@
+Health Insurance Policy. Insured: Maria Santos. Policy Number: HX-4471920. Address: 214 Maple Street, Austin, Texas, United States.
+Annual family deductible: $2,487. Out-of-pocket maximum: $8,900. Primary care visit copay: $30. Emergency room visit: $350 after deductible.
+Prescription drugs: generic $10, brand $45. Out-of-network care is covered at 50 percent after the deductible. Contact: maria.santos@example.com, 512-555-0143.
